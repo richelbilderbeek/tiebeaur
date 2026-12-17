@@ -2,3 +2,13 @@
 ^.*\.Rproj$
 ^\.Rproj\.user$
 ^LICENSE$
+^docs$
+^zensical\.toml$
+^site$
+^\.markdownlint\.jsonc$
+^\.markdownlintignore$
+^\.spellcheck\.yml$
+^\.wordlist\.txt$
+^wordlist\.dic$
+^\.github$
+^scripts$

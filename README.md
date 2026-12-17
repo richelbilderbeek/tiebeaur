@@ -6,3 +6,7 @@ Branch   |[![Travis CI logo](pics/TravisCI.png)](https://travis-ci.org)         
 `develop`|[![Build Status](https://travis-ci.org/richelbilderbeek/tiebeaur.svg?branch=develop)](https://travis-ci.org/richelbilderbeek/tiebeaur) | [![codecov.io](https://codecov.io/github/richelbilderbeek/tiebeaur/coverage.svg?branch=develop)](https://codecov.io/github/richelbilderbeek/tiebeaur?branch=develop)
 
 Convert a (BEAST2) XML file to a BEAST2 inference model
+
+## Website
+
+See [the tiebeaur website](https://richelbilderbeek.github.io/tiebeaur/).
