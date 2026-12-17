@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Logo of the tiebeaur R package: a hexagon sticker, 43.9 x 50.8 mm -->
+<svg xmlns="http://www.w3.org/2000/svg" width="518.6" height="600" viewBox="0 0 518.6 600">
+  <title>tiebeaur</title>
+  <!-- Hexagon with border -->
+  <polygon points="259.3,6 513.4,153 513.4,447 259.3,594 5.2,447 5.2,153"
+           fill="#37474f" stroke="#4fc3f7" stroke-width="12" stroke-linejoin="round"/>
+
+  <!-- An XML file becomes a BEAST2 inference model -->
+  <path d="M 150 175 H 215 L 245 205 V 345 H 150 Z" fill="#ffffff"
+        stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M 215 175 V 205 H 245" fill="none" stroke="#37474f" stroke-width="5"
+        stroke-linejoin="round"/>
+  <text x="197" y="290" text-anchor="middle" font-family="DejaVu Sans Mono, monospace"
+        font-weight="bold" font-size="36" fill="#37474f">&lt;/&gt;</text>
+  <path d="M 256 260 H 286" stroke="#4fc3f7" stroke-width="16" stroke-linecap="round"/>
+  <polyline points="274,242 293,260 274,278" fill="none" stroke="#4fc3f7"
+            stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 318.0 263.0 H 328.5 M 328.5 230.0 V 296.0 M 328.5 230.0 H 349.5 M 349.5 212.0 V 248.0 M 349.5 212.0 H 388.0 M 349.5 248.0 H 388.0 M 328.5 296.0 H 360.0 M 360.0 278.0 V 314.0 M 360.0 278.0 H 388.0 M 360.0 314.0 H 388.0" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="388.0" cy="212.0" r="8.8" fill="#ffffff"/><circle cx="388.0" cy="248.0" r="8.8" fill="#ffffff"/><circle cx="388.0" cy="278.0" r="8.8" fill="#ffffff"/><circle cx="388.0" cy="314.0" r="8.8" fill="#ffffff"/>
+
+  <!-- Name of the package -->
+  <text x="259.3" y="481" text-anchor="middle"
+        font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-weight="bold"
+        font-size="74" fill="#ffffff">tiebeaur</text>
+</svg>
